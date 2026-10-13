@@ -29,7 +29,8 @@
 
     <!-- Quick Presets -->
     <div class="presets-bar">
-      <span class="preset-label">Load Reference Case:</span>
+      <span class="preset-label">Load Preset / Template:</span>
+      <button class="btn btn-outline" id="loadDefault">Default Template</button>
       <button class="btn btn-outline" id="loadC2001">C-2001 (Repair)</button>
       <button class="btn btn-outline" id="loadC2002">C-2002 (Replace)</button>
       <button class="btn btn-outline" id="loadC2003">C-2003 (Escalate)</button>
@@ -48,8 +49,46 @@
         </div>
 
         <div id="jsonModeContainer" class="card-body">
+          <div class="instructions-banner">
+            <div class="instructions-header">
+              <span class="info-icon">&#9432;</span>
+              <strong>Quick Guide &amp; Editable Fields</strong>
+            </div>
+            <p>Modify the JSON below to describe your service ticket. <strong>Primary fields to edit:</strong></p>
+            <ul class="instructions-list">
+              <li><code>product_category</code>, <code>product_age_months</code>, <code>purchase_price</code>, <code>replacement_price</code></li>
+              <li><code>warranty_status</code> (<em>in_warranty</em>, <em>extended</em>, <em>out_of_warranty</em>, <em>unknown</em>)</li>
+              <li><code>fault_category</code> (e.g. <em>noise_or_vibration</em>, <em>not_cooling</em>, <em>no_power</em>)</li>
+              <li><code>symptom_text</code>: Describe the product condition in normal language</li>
+              <li><code>customer_sentiment</code> (<em>negative</em>, <em>neutral</em>, <em>positive</em>), <code>prior_repairs_12m</code></li>
+            </ul>
+            <p class="instructions-note">Technical fields (<code>case_id</code>, <code>parts</code>, <code>labour_hours</code>, <code>labour_rate_per_hour</code>, <code>technician_travel_minutes</code>) are prefilled with sensible example values and may also be edited. <strong>Please preserve valid JSON syntax.</strong></p>
+          </div>
+
           <label for="jsonEditor" class="field-label">Request Payload (JSON)</label>
-          <textarea id="jsonEditor" class="code-editor" spellcheck="false"></textarea>
+          <textarea id="jsonEditor" class="code-editor" spellcheck="false">{
+  "case_id": "CASE-NEW-001",
+  "product_category": "washing_machine",
+  "product_age_months": 36,
+  "purchase_price": 35000,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "noise_or_vibration",
+  "parts": [
+    {
+      "sku": "WM-PART-001",
+      "description": "Example replacement part",
+      "price": 2500,
+      "lead_time_days": 5
+    }
+  ],
+  "labour_hours": 2,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 30,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "Describe the product condition here. Example: The washing machine makes a loud noise during the spin cycle."
+}</textarea>
           
           <div class="actions">
             <button class="btn btn-primary" id="btnSubmit">

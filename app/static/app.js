@@ -1,4 +1,26 @@
-// Bruviti Repair vs Replace UI Client
+const DEFAULT_TEMPLATE = {
+  case_id: "CASE-NEW-001",
+  product_category: "washing_machine",
+  product_age_months: 36,
+  purchase_price: 35000,
+  replacement_price: 40000,
+  warranty_status: "out_of_warranty",
+  fault_category: "noise_or_vibration",
+  parts: [
+    {
+      sku: "WM-PART-001",
+      description: "Example replacement part",
+      price: 2500,
+      lead_time_days: 5
+    }
+  ],
+  labour_hours: 2,
+  labour_rate_per_hour: 900,
+  technician_travel_minutes: 30,
+  prior_repairs_12m: 0,
+  customer_sentiment: "neutral",
+  symptom_text: "Describe the product condition here. Example: The washing machine makes a loud noise during the spin cycle."
+};
 
 const PRESETS = {
   c2001: {
@@ -116,10 +138,17 @@ const btnUploadSubmit = document.getElementById("btnUploadSubmit");
 
 let selectedFile = null;
 
-// Initialize with C-2001
-jsonEditor.value = JSON.stringify(PRESETS.c2001, null, 2);
+// Initialize with the standard predefined template
+jsonEditor.value = JSON.stringify(DEFAULT_TEMPLATE, null, 2);
 
 // Preset loaders
+const btnLoadDefault = document.getElementById("loadDefault");
+if (btnLoadDefault) {
+  btnLoadDefault.addEventListener("click", () => {
+    jsonEditor.value = JSON.stringify(DEFAULT_TEMPLATE, null, 2);
+  });
+}
+
 document.getElementById("loadC2001").addEventListener("click", () => {
   jsonEditor.value = JSON.stringify(PRESETS.c2001, null, 2);
   evaluateCase();

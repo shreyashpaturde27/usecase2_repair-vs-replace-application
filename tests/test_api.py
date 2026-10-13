@@ -182,3 +182,42 @@ def test_upload_batch_json_file():
     assert isinstance(data, list)
     assert len(data) == 1
     assert data[0]["case_id"] == "BATCH-1"
+
+
+def test_decide_default_template_api():
+    """Verify that the predefined frontend default template produces a valid
+    successful decision when submitted to POST /decide.
+    """
+    default_payload = {
+        "case_id": "CASE-NEW-001",
+        "product_category": "washing_machine",
+        "product_age_months": 36,
+        "purchase_price": 35000,
+        "replacement_price": 40000,
+        "warranty_status": "out_of_warranty",
+        "fault_category": "noise_or_vibration",
+        "parts": [
+            {
+                "sku": "WM-PART-001",
+                "description": "Example replacement part",
+                "price": 2500,
+                "lead_time_days": 5,
+            }
+        ],
+        "labour_hours": 2,
+        "labour_rate_per_hour": 900,
+        "technician_travel_minutes": 30,
+        "prior_repairs_12m": 0,
+        "customer_sentiment": "neutral",
+        "symptom_text": "Describe the product condition here. Example: The washing machine makes a loud noise during the spin cycle.",
+    }
+    response = client.post("/decide", json=default_payload)
+    assert response.status_code == 200
+    data = response.json()
+    assert data["case_id"] == "CASE-NEW-001"
+    assert data["decision"] == "repair"
+    # Cost = 2500 + (2 * 900) + (30/60 * 900) = 2500 + 1800 + 450 = 4750.0
+    assert data["estimated_repair_cost"] == 4750.0
+    assert data["confidence"] == 0.9
+    assert "rule D2" in data["reason"]
+
