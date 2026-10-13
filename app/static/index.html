@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bruviti - Repair vs Replace Decision Engine</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-left">
+        <div class="logo">
+          <span class="logo-mark">B</span>
+          <span class="logo-text">Bruviti Decision Engine</span>
+        </div>
+        <p class="tagline">Use Case 2: Repair vs Replace Policy Classifier (Rules D0–D6)</p>
+      </div>
+      <div class="header-right">
+        <div id="healthBadge" class="health-badge checking">
+          <span class="dot"></span>
+          <span id="healthStatus">Checking /health...</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Quick Presets -->
+    <div class="presets-bar">
+      <span class="preset-label">Load Reference Case:</span>
+      <button class="btn btn-outline" id="loadC2001">C-2001 (Repair)</button>
+      <button class="btn btn-outline" id="loadC2002">C-2002 (Replace)</button>
+      <button class="btn btn-outline" id="loadC2003">C-2003 (Escalate)</button>
+      <button class="btn btn-outline" id="loadHazard">Hazard (Escalate)</button>
+    </div>
+
+    <main class="grid-layout">
+      <!-- Input Column -->
+      <section class="card input-card">
+        <div class="card-header">
+          <h2>Service Case Input</h2>
+          <div class="mode-toggles">
+            <button class="tab-btn active" id="tabJson">JSON Mode</button>
+            <button class="tab-btn" id="tabUpload">Upload File</button>
+          </div>
+        </div>
+
+        <div id="jsonModeContainer" class="card-body">
+          <label for="jsonEditor" class="field-label">Request Payload (JSON)</label>
+          <textarea id="jsonEditor" class="code-editor" spellcheck="false"></textarea>
+          
+          <div class="actions">
+            <button class="btn btn-primary" id="btnSubmit">
+              <span class="btn-text">Evaluate Case (POST /decide)</span>
+            </button>
+            <button class="btn btn-secondary" id="btnFormat">Format JSON</button>
+          </div>
+        </div>
+
+        <div id="uploadModeContainer" class="card-body hidden">
+          <div class="upload-dropzone" id="dropzone">
+            <div class="upload-icon">📁</div>
+            <p><strong>Click to browse</strong> or drag & drop a JSON file</p>
+            <span class="upload-hint">Supports single case JSON or list of cases</span>
+            <input type="file" id="fileInput" accept=".json" class="hidden-input">
+          </div>
+          <div class="actions">
+            <button class="btn btn-primary" id="btnUploadSubmit" disabled>
+              Upload &amp; Evaluate
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Output Column -->
+      <section class="card result-card">
+        <div class="card-header">
+          <h2>Decision &amp; Analysis</h2>
+          <span class="response-status" id="responseStatusBadge">Awaiting input</span>
+        </div>
+
+        <div class="card-body">
+          <div id="resultEmpty" class="placeholder-state">
+            <div class="placeholder-icon">⚖️</div>
+            <p>Select a reference case above or enter a case JSON to view the policy decision.</p>
+          </div>
+
+          <div id="resultContent" class="hidden">
+            <!-- Decision Badge Card -->
+            <div class="decision-banner" id="decisionBanner">
+              <div class="decision-meta">
+                <span class="decision-label">Recommended Decision</span>
+                <span class="decision-title" id="decisionTitle">REPAIR</span>
+              </div>
+              <div class="decision-cost-box">
+                <span class="cost-label">Estimated Repair Cost</span>
+                <span class="cost-value" id="decisionCost">$0.00</span>
+              </div>
+            </div>
+
+            <!-- Metrics Grid -->
+            <div class="metrics-grid">
+              <div class="metric-box">
+                <span class="metric-title">Case ID</span>
+                <span class="metric-value font-mono" id="metricCaseId">-</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-title">Confidence</span>
+                <div class="confidence-bar-wrap">
+                  <div class="confidence-bar" id="confidenceBar" style="width: 0%"></div>
+                </div>
+                <span class="metric-value" id="metricConfidence">0%</span>
+              </div>
+            </div>
+
+            <!-- Explanation Reason -->
+            <div class="reason-box">
+              <span class="reason-heading">Policy Reason</span>
+              <p class="reason-text" id="reasonText">-</p>
+            </div>
+
+            <!-- Raw JSON Output -->
+            <div class="raw-response-wrap">
+              <span class="raw-label">Response JSON</span>
+              <pre class="code-viewer"><code id="rawResponse">{}</code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
