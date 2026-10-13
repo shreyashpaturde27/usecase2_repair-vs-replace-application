@@ -29,8 +29,9 @@ def evaluate_policy(case: ServiceCaseRequest) -> DecisionResponse:
     # ---------------------------------------------------------
     # D0: Compute estimated repair cost
     # ---------------------------------------------------------
+    parts = case.parts if case.parts is not None else []
     estimated_cost, cost_error = compute_repair_cost(
-        parts=case.parts,
+        parts=parts,
         labour_hours=case.labour_hours,
         labour_rate_per_hour=case.labour_rate_per_hour,
         technician_travel_minutes=case.technician_travel_minutes,
@@ -40,10 +41,13 @@ def evaluate_policy(case: ServiceCaseRequest) -> DecisionResponse:
     # D5 & D6: Escalation checks (Win over everything)
     # ---------------------------------------------------------
 
+    prior_repairs = case.prior_repairs_12m if case.prior_repairs_12m is not None else 0
+    sentiment = case.customer_sentiment.lower() if case.customer_sentiment else "neutral"
+
     # D5 Check 1: Two or more repairs in the last 12 months and negative sentiment
     has_repeat_negative = (
-        case.prior_repairs_12m >= 2
-        and case.customer_sentiment.lower() == "negative"
+        prior_repairs >= 2
+        and sentiment == "negative"
     )
 
     # D5 Check 2: Cost cannot be computed due to null part price or null labour hours
@@ -59,7 +63,7 @@ def evaluate_policy(case: ServiceCaseRequest) -> DecisionResponse:
             reason="Two prior repairs with negative sentiment (rule D5) and part price missing; cannot cost the repair.",
         )
 
-    # D5 Check 3: Safety hazard in symptom text
+    # D5 Check 3: Safety hazard in symptom text (with negation filtering)
     safety_hazard = detect_safety_hazard(case.symptom_text)
     if safety_hazard:
         return DecisionResponse(
@@ -107,7 +111,7 @@ def evaluate_policy(case: ServiceCaseRequest) -> DecisionResponse:
     # ---------------------------------------------------------
     # D4: Unknown warranty resolution
     # ---------------------------------------------------------
-    raw_warranty = case.warranty_status.lower()
+    raw_warranty = case.warranty_status.lower() if case.warranty_status else "unknown"
     warranty_inferred = False
 
     if raw_warranty == "unknown":
@@ -122,69 +126,69 @@ def evaluate_policy(case: ServiceCaseRequest) -> DecisionResponse:
         effective_warranty = "out_of_warranty"
 
     # ---------------------------------------------------------
-    # D1b Check before replacement_price dependency check
-    # D1b replaces regardless of cost if lead time > 21 days
+    # D3: Travel rule (Evaluated before D1/D2 per D6 precedence)
     # ---------------------------------------------------------
-    part_exceeding_lead_time = None
+    travel_mins = case.technician_travel_minutes if case.technician_travel_minutes is not None else 0
+    if (
+        case.replacement_price is not None
+        and case.replacement_price > 0
+        and travel_mins > D3_TRAVEL_MINUTES_THRESHOLD
+    ):
+        cost_ratio_d3 = estimated_cost / case.replacement_price
+        if cost_ratio_d3 > D3_COST_THRESHOLD:
+            near_threshold = abs(cost_ratio_d3 - D3_COST_THRESHOLD) <= D6_NEAR_THRESHOLD_DELTA
+            confidence = compute_confidence(
+                base_confidence=0.85,
+                warranty_inferred=warranty_inferred,
+                near_threshold=near_threshold,
+            )
+            cost_pct = round(cost_ratio_d3 * 100)
+            return DecisionResponse(
+                case_id=case.case_id,
+                decision="replace",
+                estimated_repair_cost=estimated_cost,
+                confidence=confidence,
+                reason=(
+                    f"Technician travel {travel_mins} mins exceeds 120 mins and repair cost "
+                    f"is {cost_pct}% of replacement (exceeds 40% limit): rule D3."
+                ),
+            )
+
+    # ---------------------------------------------------------
+    # D1: In warranty or extended
+    # ---------------------------------------------------------
     if effective_warranty == "in_warranty":
-        for part in case.parts:
+        # D1b: Replace if any required part has a lead time over 21 days, regardless of cost
+        part_exceeding_lead_time = None
+        for part in parts:
             if part.lead_time_days is not None and part.lead_time_days > D1B_MAX_LEAD_TIME_DAYS:
                 part_exceeding_lead_time = part
                 break
 
-    if part_exceeding_lead_time is not None:
-        confidence = compute_confidence(0.85, warranty_inferred=warranty_inferred)
-        return DecisionResponse(
-            case_id=case.case_id,
-            decision="replace",
-            estimated_repair_cost=estimated_cost,
-            confidence=confidence,
-            reason=(
-                f"In warranty and part lead time {part_exceeding_lead_time.lead_time_days} "
-                f"days exceeds the 21-day limit: rule D1b."
-            ),
-        )
+        if part_exceeding_lead_time is not None:
+            confidence = compute_confidence(0.85, warranty_inferred=warranty_inferred)
+            return DecisionResponse(
+                case_id=case.case_id,
+                decision="replace",
+                estimated_repair_cost=estimated_cost,
+                confidence=confidence,
+                reason=(
+                    f"In warranty and part lead time {part_exceeding_lead_time.lead_time_days} "
+                    f"days exceeds the 21-day limit: rule D1b."
+                ),
+            )
 
-    # D5 Check 5: Replacement price null and the decision depends on it
-    # If D1b did not trigger, decisions under D3, D1a, and D2 all depend on replacement_price.
-    if case.replacement_price is None or case.replacement_price <= 0:
-        return DecisionResponse(
-            case_id=case.case_id,
-            decision="escalate",
-            estimated_repair_cost=estimated_cost,
-            confidence=0.7,
-            reason="Replacement price null and the decision depends on it: rule D5.",
-        )
+        # D1a depends on replacement_price: escalate if replacement_price is missing
+        if case.replacement_price is None or case.replacement_price <= 0:
+            return DecisionResponse(
+                case_id=case.case_id,
+                decision="escalate",
+                estimated_repair_cost=estimated_cost,
+                confidence=0.7,
+                reason="Replacement price null and the decision depends on it: rule D5.",
+            )
 
-    cost_ratio = estimated_cost / case.replacement_price
-
-    # ---------------------------------------------------------
-    # D3: Travel rule
-    # ---------------------------------------------------------
-    travel_mins = case.technician_travel_minutes if case.technician_travel_minutes is not None else 0
-    if travel_mins > D3_TRAVEL_MINUTES_THRESHOLD and cost_ratio > D3_COST_THRESHOLD:
-        near_threshold = abs(cost_ratio - D3_COST_THRESHOLD) <= D6_NEAR_THRESHOLD_DELTA
-        confidence = compute_confidence(
-            base_confidence=0.85,
-            warranty_inferred=warranty_inferred,
-            near_threshold=near_threshold,
-        )
-        cost_pct = round(cost_ratio * 100)
-        return DecisionResponse(
-            case_id=case.case_id,
-            decision="replace",
-            estimated_repair_cost=estimated_cost,
-            confidence=confidence,
-            reason=(
-                f"Technician travel {travel_mins} mins exceeds 120 mins and repair cost "
-                f"is {cost_pct}% of replacement (exceeds 40% limit): rule D3."
-            ),
-        )
-
-    # ---------------------------------------------------------
-    # D1: In warranty or extended (D1a)
-    # ---------------------------------------------------------
-    if effective_warranty == "in_warranty":
+        cost_ratio = estimated_cost / case.replacement_price
         near_threshold = abs(cost_ratio - D1A_COST_THRESHOLD) <= D6_NEAR_THRESHOLD_DELTA
         confidence = compute_confidence(
             base_confidence=0.90,
@@ -199,9 +203,7 @@ def evaluate_policy(case: ServiceCaseRequest) -> DecisionResponse:
                 decision="replace",
                 estimated_repair_cost=estimated_cost,
                 confidence=confidence,
-                reason=(
-                    f"In warranty, repair cost {cost_pct}% exceeds 60% of replacement: rule D1a."
-                ),
+                reason=f"In warranty, repair cost {cost_pct}% exceeds 60% of replacement: rule D1a.",
             )
         else:
             return DecisionResponse(
@@ -209,15 +211,22 @@ def evaluate_policy(case: ServiceCaseRequest) -> DecisionResponse:
                 decision="repair",
                 estimated_repair_cost=estimated_cost,
                 confidence=confidence,
-                reason=(
-                    f"In warranty, repair cost {cost_pct}% within 60% of replacement: rule D1a."
-                ),
+                reason=f"In warranty, repair cost {cost_pct}% within 60% of replacement: rule D1a.",
             )
 
     # ---------------------------------------------------------
     # D2: Out of warranty
     # ---------------------------------------------------------
-    # Check expected life from Appendix E
+    # D2 requires replacement_price
+    if case.replacement_price is None or case.replacement_price <= 0:
+        return DecisionResponse(
+            case_id=case.case_id,
+            decision="escalate",
+            estimated_repair_cost=estimated_cost,
+            confidence=0.7,
+            reason="Replacement price null and the decision depends on it: rule D5.",
+        )
+
     expected_life_years = EXPECTED_LIFE_YEARS.get(case.product_category)
     if expected_life_years is None:
         return DecisionResponse(
@@ -228,14 +237,33 @@ def evaluate_policy(case: ServiceCaseRequest) -> DecisionResponse:
             reason=f"Unknown product category '{case.product_category}': cannot evaluate rule D2.",
         )
 
-    # Check product age
+    cost_ratio = estimated_cost / case.replacement_price
+    cost_pct = round(cost_ratio * 100)
+
+    # If repair cost exceeds 50%, replace unconditionally under D2 (decision does not depend on age)
+    if cost_ratio > D2_COST_THRESHOLD:
+        near_threshold = abs(cost_ratio - D2_COST_THRESHOLD) <= D6_NEAR_THRESHOLD_DELTA
+        confidence = compute_confidence(
+            base_confidence=0.90,
+            warranty_inferred=warranty_inferred,
+            near_threshold=near_threshold,
+        )
+        return DecisionResponse(
+            case_id=case.case_id,
+            decision="replace",
+            estimated_repair_cost=estimated_cost,
+            confidence=confidence,
+            reason=f"Out of warranty, repair cost {cost_pct}% exceeds 50% of replacement: rule D2.",
+        )
+
+    # If repair cost is at most 50%, recommending repair depends on verifying age <= 70%
     if case.product_age_months is None:
         return DecisionResponse(
             case_id=case.case_id,
             decision="escalate",
             estimated_repair_cost=estimated_cost,
             confidence=0.7,
-            reason="Product age is null and rule D2 out-of-warranty decision depends on it: rule D5.",
+            reason="Product age is null and rule D2 repair decision depends on it: rule D5.",
         )
 
     expected_life_months = expected_life_years * 12
@@ -251,10 +279,7 @@ def evaluate_policy(case: ServiceCaseRequest) -> DecisionResponse:
         near_threshold=near_threshold,
     )
 
-    cost_pct = round(cost_ratio * 100)
-
-    # D2 condition: repair cost <= 50% AND product age <= 70% of expected life
-    if cost_ratio <= D2_COST_THRESHOLD and age_ratio <= D2_AGE_THRESHOLD:
+    if age_ratio <= D2_AGE_THRESHOLD:
         return DecisionResponse(
             case_id=case.case_id,
             decision="repair",
@@ -263,18 +288,11 @@ def evaluate_policy(case: ServiceCaseRequest) -> DecisionResponse:
             reason=f"Out of warranty, repair cost {cost_pct}% of replacement, age within 70% of expected life: rule D2.",
         )
     else:
-        reasons = []
-        if cost_ratio > D2_COST_THRESHOLD:
-            reasons.append(f"repair cost {cost_pct}% exceeds 50% of replacement")
-        if age_ratio > D2_AGE_THRESHOLD:
-            age_pct = round(age_ratio * 100)
-            reasons.append(f"age {age_pct}% exceeds 70% of expected life")
-        
-        reason_text = " and ".join(reasons)
+        age_pct = round(age_ratio * 100)
         return DecisionResponse(
             case_id=case.case_id,
             decision="replace",
             estimated_repair_cost=estimated_cost,
             confidence=confidence,
-            reason=f"Out of warranty, {reason_text}: rule D2.",
+            reason=f"Out of warranty, product age {age_pct}% exceeds 70% of expected life: rule D2.",
         )

@@ -63,7 +63,8 @@ D4_AGE_THRESHOLD_MONTHS = 24       # Unknown warranty age threshold
 D6_NEAR_THRESHOLD_DELTA = 0.02     # Within 2 percentage points
 
 # D5 Safety hazard indicators explicitly cited: sparks, smoke, gas smell, electric shock, fire
-# Plus close morphological variants (spark, smoking, gas leak/smell, shocked, flame, burning)
+# Plus close morphological variants (spark, smoking, gas leak/smell, flame, burning)
+# Note: figurative words like standalone 'shocked' are excluded.
 SAFETY_HAZARD_TERMS: List[str] = [
     "spark",
     "sparks",
@@ -76,7 +77,6 @@ SAFETY_HAZARD_TERMS: List[str] = [
     "gas leak",
     "electric shock",
     "electrical shock",
-    "shocked",
     "electrocution",
     "fire",
     "caught fire",
@@ -85,6 +85,13 @@ SAFETY_HAZARD_TERMS: List[str] = [
     "burning smell",
     "charred",
 ]
+
+# Fault categories that are general/catch-all and should not trigger contradiction escalations
+NON_CONTRADICTABLE_CATEGORIES: Set[str] = {
+    "other",
+    "installation_or_setup",
+}
+
 
 # Symptom keywords mapping to detect structured field contradictions (D5)
 # When declared fault_category is X, but symptom unambiguously specifies Y and not X.

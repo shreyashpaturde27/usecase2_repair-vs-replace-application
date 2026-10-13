@@ -19,13 +19,13 @@ class ServiceCaseRequest(BaseModel):
     replacement_price: Optional[float] = Field(None, description="Current price of equivalent replacement model, or null")
     warranty_status: str = Field(..., description="in_warranty, extended, out_of_warranty, or unknown")
     fault_category: str = Field(..., description="One of the twelve fault categories in Appendix F")
-    parts: List[PartItem] = Field(default_factory=list, description="List of required replacement parts")
+    parts: Optional[List[PartItem]] = Field(default_factory=list, description="List of required replacement parts, or null")
     labour_hours: Optional[float] = Field(None, description="Estimated hours on site, or null")
-    labour_rate_per_hour: float = Field(..., description="Hourly labour rate")
+    labour_rate_per_hour: Optional[float] = Field(None, description="Hourly labour rate, or null if missing in incomplete ticket")
     technician_travel_minutes: Optional[int] = Field(None, description="One way technician travel time in minutes, or null")
-    prior_repairs_12m: int = Field(0, description="Repairs on this unit in the last 12 months")
-    customer_sentiment: str = Field("neutral", description="negative, neutral, or positive")
-    symptom_text: str = Field("", description="Free text from customer or service ticket")
+    prior_repairs_12m: Optional[int] = Field(0, description="Repairs on this unit in the last 12 months")
+    customer_sentiment: Optional[str] = Field("neutral", description="negative, neutral, or positive")
+    symptom_text: Optional[str] = Field("", description="Free text from customer or service ticket")
 
 
 class DecisionResponse(BaseModel):
