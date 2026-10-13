@@ -256,3 +256,61 @@ def test_api_rejects_malformed_syntax_with_http_422():
     """Completely invalid payload (missing case_id or invalid types) must still return 422."""
     response = client.post("/decide", json={"invalid_field": 123})
     assert response.status_code == 422
+
+
+# ----------------------------------------------------------------------
+# Fix 1 & 2 Regressions: D2 Age Override & Unknown Warranty Null Age
+# ----------------------------------------------------------------------
+def test_d2_age_exceeds_70_percent_replaces_even_if_replacement_price_is_null():
+    """T-038 scenario: Out-of-warranty washing machine with age 110 months (> 70% of 120m)
+    must replace under D2 even when replacement_price is null.
+    """
+    case = ServiceCaseRequest(
+        case_id="T-038-REG",
+        product_category="washing_machine",
+        product_age_months=110,
+        purchase_price=40000,
+        replacement_price=None,  # Null replacement price
+        warranty_status="out_of_warranty",
+        fault_category="motor_or_drive",
+        parts=[PartItem(sku="P1", description="Motor", price=5000, lead_time_days=4)],
+        labour_hours=1.5,
+        labour_rate_per_hour=900,
+        technician_travel_minutes=40,
+        prior_repairs_12m=0,
+        customer_sentiment="neutral",
+        symptom_text="fan motor stuck",
+    )
+    res = evaluate_policy(case)
+    assert res.decision == "replace"
+    assert "rule D2" in res.reason
+    assert "exceeds 70% of expected life" in res.reason
+    assert res.estimated_repair_cost == 6950.0
+
+
+def test_unknown_warranty_with_null_age_escalates():
+    """T-028 scenario: Unknown warranty with null product age cannot determine
+    whether age is over 24 months, so it must escalate to human review under D5.
+    """
+    case = ServiceCaseRequest(
+        case_id="T-028-REG",
+        product_category="washing_machine",
+        product_age_months=None,  # Null age
+        purchase_price=44021,
+        replacement_price=40000,
+        warranty_status="unknown",
+        fault_category="motor_or_drive",
+        parts=[PartItem(sku="P1", description="Motor", price=10050.0, lead_time_days=4)],
+        labour_hours=1.5,
+        labour_rate_per_hour=900,
+        technician_travel_minutes=40,
+        prior_repairs_12m=0,
+        customer_sentiment="neutral",
+        symptom_text="fan motor stuck",
+    )
+    res = evaluate_policy(case)
+    assert res.decision == "escalate"
+    assert "rule D5" in res.reason
+    assert "Unknown warranty status with null product age" in res.reason
+    assert res.estimated_repair_cost == 12000.0
+

@@ -116,7 +116,15 @@ def evaluate_policy(case: ServiceCaseRequest) -> DecisionResponse:
 
     if raw_warranty == "unknown":
         warranty_inferred = True
-        if case.product_age_months is not None and case.product_age_months > D4_AGE_THRESHOLD_MONTHS:
+        if case.product_age_months is None:
+            return DecisionResponse(
+                case_id=case.case_id,
+                decision="escalate",
+                estimated_repair_cost=estimated_cost,
+                confidence=0.7,
+                reason="Unknown warranty status with null product age cannot be resolved: rule D5.",
+            )
+        if case.product_age_months > D4_AGE_THRESHOLD_MONTHS:
             effective_warranty = "out_of_warranty"
         else:
             effective_warranty = "in_warranty"
@@ -217,16 +225,6 @@ def evaluate_policy(case: ServiceCaseRequest) -> DecisionResponse:
     # ---------------------------------------------------------
     # D2: Out of warranty
     # ---------------------------------------------------------
-    # D2 requires replacement_price
-    if case.replacement_price is None or case.replacement_price <= 0:
-        return DecisionResponse(
-            case_id=case.case_id,
-            decision="escalate",
-            estimated_repair_cost=estimated_cost,
-            confidence=0.7,
-            reason="Replacement price null and the decision depends on it: rule D5.",
-        )
-
     expected_life_years = EXPECTED_LIFE_YEARS.get(case.product_category)
     if expected_life_years is None:
         return DecisionResponse(
@@ -235,6 +233,41 @@ def evaluate_policy(case: ServiceCaseRequest) -> DecisionResponse:
             estimated_repair_cost=estimated_cost,
             confidence=0.7,
             reason=f"Unknown product category '{case.product_category}': cannot evaluate rule D2.",
+        )
+
+    expected_life_months = expected_life_years * 12
+    age_ratio = (
+        case.product_age_months / expected_life_months
+        if case.product_age_months is not None
+        else None
+    )
+
+    # D2 Age Override: If product age exceeds 70% of expected life, replace unconditionally,
+    # even if replacement_price is null (since condition 2 of D2 fails regardless of cost).
+    if age_ratio is not None and age_ratio > D2_AGE_THRESHOLD:
+        age_pct = round(age_ratio * 100)
+        near_age_threshold = abs(age_ratio - D2_AGE_THRESHOLD) <= D6_NEAR_THRESHOLD_DELTA
+        confidence = compute_confidence(
+            base_confidence=0.90,
+            warranty_inferred=warranty_inferred,
+            near_threshold=near_age_threshold,
+        )
+        return DecisionResponse(
+            case_id=case.case_id,
+            decision="replace",
+            estimated_repair_cost=estimated_cost,
+            confidence=confidence,
+            reason=f"Out of warranty, product age {age_pct}% exceeds 70% of expected life: rule D2.",
+        )
+
+    # If age did not exceed 70%, deciding repair vs replace depends on replacement_price
+    if case.replacement_price is None or case.replacement_price <= 0:
+        return DecisionResponse(
+            case_id=case.case_id,
+            decision="escalate",
+            estimated_repair_cost=estimated_cost,
+            confidence=0.7,
+            reason="Replacement price null and the decision depends on it: rule D5.",
         )
 
     cost_ratio = estimated_cost / case.replacement_price
@@ -266,9 +299,6 @@ def evaluate_policy(case: ServiceCaseRequest) -> DecisionResponse:
             reason="Product age is null and rule D2 repair decision depends on it: rule D5.",
         )
 
-    expected_life_months = expected_life_years * 12
-    age_ratio = case.product_age_months / expected_life_months
-
     near_cost_threshold = abs(cost_ratio - D2_COST_THRESHOLD) <= D6_NEAR_THRESHOLD_DELTA
     near_age_threshold = abs(age_ratio - D2_AGE_THRESHOLD) <= D6_NEAR_THRESHOLD_DELTA
     near_threshold = near_cost_threshold or near_age_threshold
@@ -279,20 +309,10 @@ def evaluate_policy(case: ServiceCaseRequest) -> DecisionResponse:
         near_threshold=near_threshold,
     )
 
-    if age_ratio <= D2_AGE_THRESHOLD:
-        return DecisionResponse(
-            case_id=case.case_id,
-            decision="repair",
-            estimated_repair_cost=estimated_cost,
-            confidence=confidence,
-            reason=f"Out of warranty, repair cost {cost_pct}% of replacement, age within 70% of expected life: rule D2.",
-        )
-    else:
-        age_pct = round(age_ratio * 100)
-        return DecisionResponse(
-            case_id=case.case_id,
-            decision="replace",
-            estimated_repair_cost=estimated_cost,
-            confidence=confidence,
-            reason=f"Out of warranty, product age {age_pct}% exceeds 70% of expected life: rule D2.",
-        )
+    return DecisionResponse(
+        case_id=case.case_id,
+        decision="repair",
+        estimated_repair_cost=estimated_cost,
+        confidence=confidence,
+        reason=f"Out of warranty, repair cost {cost_pct}% of replacement, age within 70% of expected life: rule D2.",
+    )

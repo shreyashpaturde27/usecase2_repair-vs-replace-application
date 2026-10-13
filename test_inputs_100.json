@@ -1,0 +1,2445 @@
+[
+ {
+  "case_id": "T-001",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 38000,
+  "replacement_price": 36000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WM-MTR-114",
+    "description": "Drive motor",
+    "price": 6200,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "drum does not turn, motor hums"
+ },
+ {
+  "case_id": "T-002",
+  "product_category": "refrigerator",
+  "product_age_months": 8,
+  "purchase_price": 52000,
+  "replacement_price": 49000,
+  "warranty_status": "in_warranty",
+  "fault_category": "not_cooling",
+  "parts": [
+   {
+    "sku": "RF-CMP-220",
+    "description": "Compressor",
+    "price": 14500,
+    "lead_time_days": 28
+   }
+  ],
+  "labour_hours": 2.0,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 25,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "negative",
+  "symptom_text": "fridge warm for 3 days, food spoiled"
+ },
+ {
+  "case_id": "T-003",
+  "product_category": "dishwasher",
+  "product_age_months": 50,
+  "purchase_price": 41000,
+  "replacement_price": null,
+  "warranty_status": "extended",
+  "fault_category": "water_leak",
+  "parts": [
+   {
+    "sku": "DW-PMP-031",
+    "description": "Drain pump",
+    "price": null,
+    "lead_time_days": 6
+   }
+  ],
+  "labour_hours": 1.0,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 70,
+  "prior_repairs_12m": 2,
+  "customer_sentiment": "negative",
+  "symptom_text": "third leak this year, I want this sorted or taken away"
+ },
+ {
+  "case_id": "T-004",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 43837,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-125",
+    "description": "Replacement part",
+    "price": 18050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "fan motor stuck"
+ },
+ {
+  "case_id": "T-005",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 41650,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-328",
+    "description": "Replacement part",
+    "price": 18450.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "drum does not turn, motor hums"
+ },
+ {
+  "case_id": "T-006",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 44419,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-792",
+    "description": "Replacement part",
+    "price": 17650.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "fan motor stuck"
+ },
+ {
+  "case_id": "T-007",
+  "product_category": "washing_machine",
+  "product_age_months": 84,
+  "purchase_price": 45353,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-189",
+    "description": "Replacement part",
+    "price": 10050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "fan motor stuck"
+ },
+ {
+  "case_id": "T-008",
+  "product_category": "washing_machine",
+  "product_age_months": 85,
+  "purchase_price": 42532,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-130",
+    "description": "Replacement part",
+    "price": 10050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "drum does not turn, motor hums"
+ },
+ {
+  "case_id": "T-009",
+  "product_category": "water_heater",
+  "product_age_months": 67,
+  "purchase_price": 41312,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-617",
+    "description": "Replacement part",
+    "price": 10050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "fan motor stuck"
+ },
+ {
+  "case_id": "T-010",
+  "product_category": "microwave",
+  "product_age_months": 110,
+  "purchase_price": 40159,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "MI-MOT-303",
+    "description": "Replacement part",
+    "price": 6050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "fan motor stuck"
+ },
+ {
+  "case_id": "T-011",
+  "product_category": "washing_machine",
+  "product_age_months": 10,
+  "purchase_price": 43899,
+  "replacement_price": 40000,
+  "warranty_status": "in_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-658",
+    "description": "Replacement part",
+    "price": 22050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "motor will not start"
+ },
+ {
+  "case_id": "T-012",
+  "product_category": "washing_machine",
+  "product_age_months": 10,
+  "purchase_price": 41323,
+  "replacement_price": 40000,
+  "warranty_status": "in_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-703",
+    "description": "Replacement part",
+    "price": 22450.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "motor will not start"
+ },
+ {
+  "case_id": "T-013",
+  "product_category": "washing_machine",
+  "product_age_months": 20,
+  "purchase_price": 44857,
+  "replacement_price": 40000,
+  "warranty_status": "extended",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-106",
+    "description": "Replacement part",
+    "price": 21650.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "drum does not turn, motor hums"
+ },
+ {
+  "case_id": "T-014",
+  "product_category": "washing_machine",
+  "product_age_months": 5,
+  "purchase_price": 44189,
+  "replacement_price": 40000,
+  "warranty_status": "in_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-448",
+    "description": "Replacement part",
+    "price": 4050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "motor will not start"
+ },
+ {
+  "case_id": "T-015",
+  "product_category": "washing_machine",
+  "product_age_months": 10,
+  "purchase_price": 40933,
+  "replacement_price": 40000,
+  "warranty_status": "in_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-881",
+    "description": "Replacement part",
+    "price": 10050.0,
+    "lead_time_days": 21
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "motor will not start"
+ },
+ {
+  "case_id": "T-016",
+  "product_category": "washing_machine",
+  "product_age_months": 10,
+  "purchase_price": 40613,
+  "replacement_price": 40000,
+  "warranty_status": "in_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-489",
+    "description": "Replacement part",
+    "price": 10050.0,
+    "lead_time_days": 22
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "drum does not turn, motor hums"
+ },
+ {
+  "case_id": "T-017",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 42154,
+  "replacement_price": 40000,
+  "warranty_status": "extended",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-452",
+    "description": "Replacement part",
+    "price": 2050.0,
+    "lead_time_days": 30
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "fan motor stuck"
+ },
+ {
+  "case_id": "T-018",
+  "product_category": "washing_machine",
+  "product_age_months": 20,
+  "purchase_price": 41587,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-144",
+    "description": "Replacement part",
+    "price": 10050.0,
+    "lead_time_days": 35
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "fan motor stuck"
+ },
+ {
+  "case_id": "T-019",
+  "product_category": "washing_machine",
+  "product_age_months": 10,
+  "purchase_price": 42757,
+  "replacement_price": 40000,
+  "warranty_status": "in_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-227",
+    "description": "Replacement part",
+    "price": 13235.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 121,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "motor will not start"
+ },
+ {
+  "case_id": "T-020",
+  "product_category": "washing_machine",
+  "product_age_months": 10,
+  "purchase_price": 40473,
+  "replacement_price": 40000,
+  "warranty_status": "in_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-400",
+    "description": "Replacement part",
+    "price": 14850.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 120,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "fan motor stuck"
+ },
+ {
+  "case_id": "T-021",
+  "product_category": "washing_machine",
+  "product_age_months": 10,
+  "purchase_price": 43711,
+  "replacement_price": 40000,
+  "warranty_status": "in_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-982",
+    "description": "Replacement part",
+    "price": 12400.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 150,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "motor will not start"
+ },
+ {
+  "case_id": "T-022",
+  "product_category": "washing_machine",
+  "product_age_months": 10,
+  "purchase_price": 43464,
+  "replacement_price": 40000,
+  "warranty_status": "in_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-821",
+    "description": "Replacement part",
+    "price": 8400.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 150,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "drum does not turn, motor hums"
+ },
+ {
+  "case_id": "T-023",
+  "product_category": "washing_machine",
+  "product_age_months": 20,
+  "purchase_price": 40275,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-333",
+    "description": "Replacement part",
+    "price": 13950.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 180,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "motor will not start"
+ },
+ {
+  "case_id": "T-024",
+  "product_category": "washing_machine",
+  "product_age_months": 24,
+  "purchase_price": 45911,
+  "replacement_price": 40000,
+  "warranty_status": "unknown",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-975",
+    "description": "Replacement part",
+    "price": 20050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "drum does not turn, motor hums"
+ },
+ {
+  "case_id": "T-025",
+  "product_category": "washing_machine",
+  "product_age_months": 25,
+  "purchase_price": 45199,
+  "replacement_price": 40000,
+  "warranty_status": "unknown",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-489",
+    "description": "Replacement part",
+    "price": 20050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "motor will not start"
+ },
+ {
+  "case_id": "T-026",
+  "product_category": "washing_machine",
+  "product_age_months": 12,
+  "purchase_price": 42720,
+  "replacement_price": 40000,
+  "warranty_status": "unknown",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-954",
+    "description": "Replacement part",
+    "price": 6050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "motor will not start"
+ },
+ {
+  "case_id": "T-027",
+  "product_category": "washing_machine",
+  "product_age_months": 60,
+  "purchase_price": 40976,
+  "replacement_price": 40000,
+  "warranty_status": "unknown",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-463",
+    "description": "Replacement part",
+    "price": 10050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "drum does not turn, motor hums"
+ },
+ {
+  "case_id": "T-028",
+  "product_category": "washing_machine",
+  "product_age_months": null,
+  "purchase_price": 44021,
+  "replacement_price": 40000,
+  "warranty_status": "unknown",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-818",
+    "description": "Replacement part",
+    "price": 10050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "fan motor stuck"
+ },
+ {
+  "case_id": "T-029",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 43888,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-723",
+    "description": "Replacement part",
+    "price": 6050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 2,
+  "customer_sentiment": "negative",
+  "symptom_text": "fan motor stuck"
+ },
+ {
+  "case_id": "T-030",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 41027,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-846",
+    "description": "Replacement part",
+    "price": 6050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 3,
+  "customer_sentiment": "negative",
+  "symptom_text": "drum does not turn, motor hums"
+ },
+ {
+  "case_id": "T-031",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 40980,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-488",
+    "description": "Replacement part",
+    "price": 6050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 3,
+  "customer_sentiment": "neutral",
+  "symptom_text": "motor will not start"
+ },
+ {
+  "case_id": "T-032",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 45937,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-755",
+    "description": "Replacement part",
+    "price": 6050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 1,
+  "customer_sentiment": "negative",
+  "symptom_text": "fan motor stuck"
+ },
+ {
+  "case_id": "T-033",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 43342,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-801",
+    "description": "Replacement part",
+    "price": null,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "motor will not start"
+ },
+ {
+  "case_id": "T-034",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 45057,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-894",
+    "description": "Replacement part",
+    "price": 5000,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": null,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "drum does not turn, motor hums"
+ },
+ {
+  "case_id": "T-035",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 41374,
+  "replacement_price": 40000,
+  "warranty_status": "in_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-132",
+    "description": "Replacement part",
+    "price": null,
+    "lead_time_days": 40
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "motor will not start"
+ },
+ {
+  "case_id": "T-036",
+  "product_category": "washing_machine",
+  "product_age_months": 20,
+  "purchase_price": 40000,
+  "replacement_price": null,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-510",
+    "description": "Replacement part",
+    "price": 5000,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "motor will not start"
+ },
+ {
+  "case_id": "T-037",
+  "product_category": "washing_machine",
+  "product_age_months": 10,
+  "purchase_price": 40000,
+  "replacement_price": null,
+  "warranty_status": "in_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-167",
+    "description": "Replacement part",
+    "price": 5000,
+    "lead_time_days": 30
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "drum does not turn, motor hums"
+ },
+ {
+  "case_id": "T-038",
+  "product_category": "washing_machine",
+  "product_age_months": 110,
+  "purchase_price": 40000,
+  "replacement_price": null,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-680",
+    "description": "Replacement part",
+    "price": 5000,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "fan motor stuck"
+ },
+ {
+  "case_id": "T-039",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 41888,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "no_power",
+  "parts": [
+   {
+    "sku": "WA-NO_-771",
+    "description": "Replacement part",
+    "price": 4050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "I saw sparks from the back when I plugged it in"
+ },
+ {
+  "case_id": "T-040",
+  "product_category": "washing_machine",
+  "product_age_months": 6,
+  "purchase_price": 42995,
+  "replacement_price": 40000,
+  "warranty_status": "in_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-758",
+    "description": "Replacement part",
+    "price": 2050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "smoke coming out of the motor area"
+ },
+ {
+  "case_id": "T-041",
+  "product_category": "oven_or_cooktop",
+  "product_age_months": 30,
+  "purchase_price": 42753,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "not_heating",
+  "parts": [
+   {
+    "sku": "OV-NOT-371",
+    "description": "Replacement part",
+    "price": 6050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "strong gas smell near the burner"
+ },
+ {
+  "case_id": "T-042",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 40838,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "door_seal_or_latch",
+  "parts": [
+   {
+    "sku": "WA-DOO-862",
+    "description": "Replacement part",
+    "price": 6050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "I got an electric shock touching the door"
+ },
+ {
+  "case_id": "T-043",
+  "product_category": "refrigerator",
+  "product_age_months": 30,
+  "purchase_price": 43368,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "not_cooling",
+  "parts": [
+   {
+    "sku": "RE-NOT-369",
+    "description": "Replacement part",
+    "price": 6050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "door will not close and the latch is broken"
+ },
+ {
+  "case_id": "T-044",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 44482,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "water_leak",
+  "parts": [
+   {
+    "sku": "WA-WAT-538",
+    "description": "Replacement part",
+    "price": 6050.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "completely dead, no lights, does not switch on"
+ },
+ {
+  "case_id": "T-045",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 45387,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-508",
+    "description": "Replacement part",
+    "price": 19650.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 200,
+  "prior_repairs_12m": 2,
+  "customer_sentiment": "negative",
+  "symptom_text": "motor will not start"
+ },
+ {
+  "case_id": "T-046",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 41316,
+  "replacement_price": 40000,
+  "warranty_status": "in_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-241",
+    "description": "Replacement part",
+    "price": 6050.0,
+    "lead_time_days": 40
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 2,
+  "customer_sentiment": "negative",
+  "symptom_text": "fan motor stuck"
+ },
+ {
+  "case_id": "T-047",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 42961,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-873",
+    "description": "Replacement part",
+    "price": 17850.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "drum does not turn, motor hums"
+ },
+ {
+  "case_id": "T-048",
+  "product_category": "washing_machine",
+  "product_age_months": 10,
+  "purchase_price": 45167,
+  "replacement_price": 40000,
+  "warranty_status": "in_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-256",
+    "description": "Replacement part",
+    "price": 21850.0,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "fan motor stuck"
+ },
+ {
+  "case_id": "T-049",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 40960,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "motor will not start"
+ },
+ {
+  "case_id": "T-050",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 43578,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-494",
+    "description": "Replacement part",
+    "price": 10050.0,
+    "lead_time_days": 4
+   },
+   {
+    "sku": "X-2",
+    "description": "Seal kit",
+    "price": 1200,
+    "lead_time_days": 10
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "motor will not start"
+ },
+ {
+  "case_id": "T-051",
+  "product_category": "washing_machine",
+  "product_age_months": 18,
+  "purchase_price": 43575,
+  "replacement_price": 40000,
+  "warranty_status": "extended",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-579",
+    "description": "Replacement part",
+    "price": 6050.0,
+    "lead_time_days": 4
+   },
+   {
+    "sku": "X-3",
+    "description": "Board",
+    "price": 3000,
+    "lead_time_days": 25
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 40,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "fan motor stuck"
+ },
+ {
+  "case_id": "T-052",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 41508,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-666",
+    "description": "Replacement part",
+    "price": 5000,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": null,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "drum does not turn, motor hums"
+ },
+ {
+  "case_id": "T-053",
+  "product_category": "washing_machine",
+  "product_age_months": 30,
+  "purchase_price": 44082,
+  "replacement_price": 40000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-217",
+    "description": "Replacement part",
+    "price": 5000,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 0,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 0,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "fan motor stuck"
+ },
+ {
+  "case_id": "T-054",
+  "product_category": "air_conditioner",
+  "product_age_months": null,
+  "purchase_price": 55398,
+  "replacement_price": 49000,
+  "warranty_status": "in_warranty",
+  "fault_category": "drainage_or_blockage",
+  "parts": [
+   {
+    "sku": "AI-DRA-405",
+    "description": "Replacement part",
+    "price": 2230.0,
+    "lead_time_days": 10
+   }
+  ],
+  "labour_hours": 3.9,
+  "labour_rate_per_hour": 800,
+  "technician_travel_minutes": 150,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "negative",
+  "symptom_text": "drain seems blocked"
+ },
+ {
+  "case_id": "T-055",
+  "product_category": "dishwasher",
+  "product_age_months": 139,
+  "purchase_price": 67348,
+  "replacement_price": 65000,
+  "warranty_status": "unknown",
+  "fault_category": "not_cooling",
+  "parts": [
+   {
+    "sku": "DI-NOT-680",
+    "description": "Replacement part",
+    "price": 1105.0,
+    "lead_time_days": 3
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 800,
+    "lead_time_days": 2
+   }
+  ],
+  "labour_hours": 3.8,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 45,
+  "prior_repairs_12m": 2,
+  "customer_sentiment": "neutral",
+  "symptom_text": "fridge warm for 3 days"
+ },
+ {
+  "case_id": "T-056",
+  "product_category": "air_conditioner",
+  "product_age_months": 33,
+  "purchase_price": 74703,
+  "replacement_price": 65000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "not_cooling",
+  "parts": [
+   {
+    "sku": "AI-NOT-765",
+    "description": "Replacement part",
+    "price": 38410.0,
+    "lead_time_days": 7
+   }
+  ],
+  "labour_hours": 3.8,
+  "labour_rate_per_hour": 800,
+  "technician_travel_minutes": 60,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "not cooling, food spoiling"
+ },
+ {
+  "case_id": "T-057",
+  "product_category": "washing_machine",
+  "product_age_months": 58,
+  "purchase_price": 17037,
+  "replacement_price": 15000,
+  "warranty_status": "in_warranty",
+  "fault_category": "water_leak",
+  "parts": [
+   {
+    "sku": "WA-WAT-980",
+    "description": "Replacement part",
+    "price": -375.0,
+    "lead_time_days": 3
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 300,
+    "lead_time_days": 5
+   }
+  ],
+  "labour_hours": 3.0,
+  "labour_rate_per_hour": 700,
+  "technician_travel_minutes": 45,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "negative",
+  "symptom_text": "leaks from the bottom during cycle"
+ },
+ {
+  "case_id": "T-058",
+  "product_category": "refrigerator",
+  "product_age_months": 34,
+  "purchase_price": 69130,
+  "replacement_price": null,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "electrical_or_control_board",
+  "parts": [
+   {
+    "sku": "RE-ELE-578",
+    "description": "Replacement part",
+    "price": 33626.67,
+    "lead_time_days": 18
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 1500,
+    "lead_time_days": 11
+   }
+  ],
+  "labour_hours": 1.2,
+  "labour_rate_per_hour": 700,
+  "technician_travel_minutes": 110,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "negative",
+  "symptom_text": "control board error code"
+ },
+ {
+  "case_id": "T-059",
+  "product_category": "oven_or_cooktop",
+  "product_age_months": 87,
+  "purchase_price": 15997,
+  "replacement_price": 15000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "other",
+  "parts": [
+   {
+    "sku": "OV-OTH-982",
+    "description": "Replacement part",
+    "price": 400.0,
+    "lead_time_days": 18
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 1500,
+    "lead_time_days": 9
+   }
+  ],
+  "labour_hours": 1.1,
+  "labour_rate_per_hour": 1000,
+  "technician_travel_minutes": 45,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "negative",
+  "symptom_text": "not working as before"
+ },
+ {
+  "case_id": "T-060",
+  "product_category": "washing_machine",
+  "product_age_months": 43,
+  "purchase_price": 51097,
+  "replacement_price": 49000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "water_leak",
+  "parts": [
+   {
+    "sku": "WA-WAT-813",
+    "description": "Replacement part",
+    "price": 37700.0,
+    "lead_time_days": 18
+   }
+  ],
+  "labour_hours": 0.5,
+  "labour_rate_per_hour": 1000,
+  "technician_travel_minutes": 60,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "dripping from the door"
+ },
+ {
+  "case_id": "T-061",
+  "product_category": "water_heater",
+  "product_age_months": 20,
+  "purchase_price": 25034,
+  "replacement_price": 22000,
+  "warranty_status": "in_warranty",
+  "fault_category": "control_panel_or_display",
+  "parts": [
+   {
+    "sku": "WA-CON-643",
+    "description": "Replacement part",
+    "price": 18660.0,
+    "lead_time_days": 14
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 1500,
+    "lead_time_days": 2
+   }
+  ],
+  "labour_hours": 0.7,
+  "labour_rate_per_hour": 1200,
+  "technician_travel_minutes": 125,
+  "prior_repairs_12m": 3,
+  "customer_sentiment": "neutral",
+  "symptom_text": "display blank, buttons unresponsive"
+ },
+ {
+  "case_id": "T-062",
+  "product_category": "washing_machine",
+  "product_age_months": 18,
+  "purchase_price": 24169,
+  "replacement_price": 22000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "motor_or_drive",
+  "parts": [
+   {
+    "sku": "WA-MOT-678",
+    "description": "Replacement part",
+    "price": 10780.0,
+    "lead_time_days": 30
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 800,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 2.6,
+  "labour_rate_per_hour": 1200,
+  "technician_travel_minutes": 20,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "positive",
+  "symptom_text": "fan motor stuck"
+ },
+ {
+  "case_id": "T-063",
+  "product_category": "dishwasher",
+  "product_age_months": 68,
+  "purchase_price": 80879,
+  "replacement_price": 80000,
+  "warranty_status": "extended",
+  "fault_category": "water_leak",
+  "parts": [
+   {
+    "sku": "DI-WAT-318",
+    "description": "Replacement part",
+    "price": 7800.0,
+    "lead_time_days": 2
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 800,
+    "lead_time_days": 2
+   }
+  ],
+  "labour_hours": 0.5,
+  "labour_rate_per_hour": 1200,
+  "technician_travel_minutes": 180,
+  "prior_repairs_12m": 1,
+  "customer_sentiment": "neutral",
+  "symptom_text": "dripping from the door"
+ },
+ {
+  "case_id": "T-064",
+  "product_category": "dishwasher",
+  "product_age_months": 41,
+  "purchase_price": 74155,
+  "replacement_price": 65000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "drainage_or_blockage",
+  "parts": [
+   {
+    "sku": "DI-DRA-237",
+    "description": "Replacement part",
+    "price": 5670.0,
+    "lead_time_days": 11
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 300,
+    "lead_time_days": 12
+   }
+  ],
+  "labour_hours": 2.4,
+  "labour_rate_per_hour": 1200,
+  "technician_travel_minutes": 60,
+  "prior_repairs_12m": 1,
+  "customer_sentiment": "neutral",
+  "symptom_text": "not draining, standing water"
+ },
+ {
+  "case_id": "T-065",
+  "product_category": "dishwasher",
+  "product_age_months": 54,
+  "purchase_price": 24737,
+  "replacement_price": 22000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "drainage_or_blockage",
+  "parts": [
+   {
+    "sku": "DI-DRA-145",
+    "description": "Replacement part",
+    "price": 11476.67,
+    "lead_time_days": 10
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 300,
+    "lead_time_days": 11
+   }
+  ],
+  "labour_hours": 3.7,
+  "labour_rate_per_hour": 700,
+  "technician_travel_minutes": 20,
+  "prior_repairs_12m": 1,
+  "customer_sentiment": "positive",
+  "symptom_text": "water stays in the drum"
+ },
+ {
+  "case_id": "T-066",
+  "product_category": "refrigerator",
+  "product_age_months": 114,
+  "purchase_price": 53281,
+  "replacement_price": 49000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "other",
+  "parts": [
+   {
+    "sku": "RE-OTH-251",
+    "description": "Replacement part",
+    "price": 22310.0,
+    "lead_time_days": 12
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 800,
+    "lead_time_days": 6
+   }
+  ],
+  "labour_hours": 3.7,
+  "labour_rate_per_hour": 1200,
+  "technician_travel_minutes": 10,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "negative",
+  "symptom_text": "intermittent problem, hard to describe"
+ },
+ {
+  "case_id": "T-067",
+  "product_category": "microwave",
+  "product_age_months": 116,
+  "purchase_price": 91714,
+  "replacement_price": 80000,
+  "warranty_status": "extended",
+  "fault_category": "no_power",
+  "parts": [
+   {
+    "sku": "MI-NO_-930",
+    "description": "Replacement part",
+    "price": null,
+    "lead_time_days": 18
+   }
+  ],
+  "labour_hours": 3.9,
+  "labour_rate_per_hour": 800,
+  "technician_travel_minutes": 45,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "negative",
+  "symptom_text": "completely dead, no lights"
+ },
+ {
+  "case_id": "T-068",
+  "product_category": "water_heater",
+  "product_age_months": 101,
+  "purchase_price": 82395,
+  "replacement_price": 80000,
+  "warranty_status": "unknown",
+  "fault_category": "noise_or_vibration",
+  "parts": [
+   {
+    "sku": "WA-NOI-571",
+    "description": "Replacement part",
+    "price": null,
+    "lead_time_days": 3
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 300,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 1.8,
+  "labour_rate_per_hour": 700,
+  "technician_travel_minutes": 125,
+  "prior_repairs_12m": 2,
+  "customer_sentiment": "positive",
+  "symptom_text": "vibrates and walks across the floor"
+ },
+ {
+  "case_id": "T-069",
+  "product_category": "refrigerator",
+  "product_age_months": 85,
+  "purchase_price": 15260,
+  "replacement_price": 15000,
+  "warranty_status": "extended",
+  "fault_category": "door_seal_or_latch",
+  "parts": [
+   {
+    "sku": "RE-DOO-367",
+    "description": "Replacement part",
+    "price": -4080.0,
+    "lead_time_days": 18
+   }
+  ],
+  "labour_hours": 2.9,
+  "labour_rate_per_hour": 1200,
+  "technician_travel_minutes": 90,
+  "prior_repairs_12m": 3,
+  "customer_sentiment": "negative",
+  "symptom_text": "door will not close properly"
+ },
+ {
+  "case_id": "T-070",
+  "product_category": "washing_machine",
+  "product_age_months": 153,
+  "purchase_price": 80533,
+  "replacement_price": 80000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "not_heating",
+  "parts": [
+   {
+    "sku": "WA-NOT-546",
+    "description": "Replacement part",
+    "price": 32940.0,
+    "lead_time_days": 2
+   }
+  ],
+  "labour_hours": 1.8,
+  "labour_rate_per_hour": 1200,
+  "technician_travel_minutes": 45,
+  "prior_repairs_12m": 1,
+  "customer_sentiment": "neutral",
+  "symptom_text": "not heating up, stays lukewarm"
+ },
+ {
+  "case_id": "T-071",
+  "product_category": "water_heater",
+  "product_age_months": 121,
+  "purchase_price": 83711,
+  "replacement_price": 80000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "other",
+  "parts": [
+   {
+    "sku": "WA-OTH-518",
+    "description": "Replacement part",
+    "price": 77410.0,
+    "lead_time_days": 6
+   }
+  ],
+  "labour_hours": 2.7,
+  "labour_rate_per_hour": 700,
+  "technician_travel_minutes": 60,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "intermittent problem, hard to describe"
+ },
+ {
+  "case_id": "T-072",
+  "product_category": "refrigerator",
+  "product_age_months": 108,
+  "purchase_price": 50545,
+  "replacement_price": 49000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "water_leak",
+  "parts": [
+   {
+    "sku": "RE-WAT-904",
+    "description": "Replacement part",
+    "price": 20020.0,
+    "lead_time_days": 10
+   }
+  ],
+  "labour_hours": 1.9,
+  "labour_rate_per_hour": 700,
+  "technician_travel_minutes": 60,
+  "prior_repairs_12m": 1,
+  "customer_sentiment": "positive",
+  "symptom_text": "dripping from the door"
+ },
+ {
+  "case_id": "T-073",
+  "product_category": "oven_or_cooktop",
+  "product_age_months": null,
+  "purchase_price": 49686,
+  "replacement_price": 49000,
+  "warranty_status": "in_warranty",
+  "fault_category": "control_panel_or_display",
+  "parts": [
+   {
+    "sku": "OV-CON-869",
+    "description": "Replacement part",
+    "price": 22390.0,
+    "lead_time_days": 45
+   }
+  ],
+  "labour_hours": 0.8,
+  "labour_rate_per_hour": 1200,
+  "technician_travel_minutes": 180,
+  "prior_repairs_12m": 1,
+  "customer_sentiment": "positive",
+  "symptom_text": "display blank, buttons unresponsive"
+ },
+ {
+  "case_id": "T-074",
+  "product_category": "refrigerator",
+  "product_age_months": null,
+  "purchase_price": 50793,
+  "replacement_price": 49000,
+  "warranty_status": "in_warranty",
+  "fault_category": "not_cooling",
+  "parts": [
+   {
+    "sku": "RE-NOT-771",
+    "description": "Replacement part",
+    "price": 27266.67,
+    "lead_time_days": 45
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 300,
+    "lead_time_days": 7
+   }
+  ],
+  "labour_hours": 2.5,
+  "labour_rate_per_hour": 1000,
+  "technician_travel_minutes": 125,
+  "prior_repairs_12m": 1,
+  "customer_sentiment": "positive",
+  "symptom_text": "room stays hot, no cold air"
+ },
+ {
+  "case_id": "T-075",
+  "product_category": "microwave",
+  "product_age_months": 67,
+  "purchase_price": 74263,
+  "replacement_price": 65000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "other",
+  "parts": [
+   {
+    "sku": "MI-OTH-553",
+    "description": "Replacement part",
+    "price": 28790.0,
+    "lead_time_days": 21
+   }
+  ],
+  "labour_hours": 2.8,
+  "labour_rate_per_hour": 1200,
+  "technician_travel_minutes": 180,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "positive",
+  "symptom_text": "not working as before"
+ },
+ {
+  "case_id": "T-076",
+  "product_category": "oven_or_cooktop",
+  "product_age_months": 115,
+  "purchase_price": 83295,
+  "replacement_price": 80000,
+  "warranty_status": "unknown",
+  "fault_category": "electrical_or_control_board",
+  "parts": [
+   {
+    "sku": "OV-ELE-179",
+    "description": "Replacement part",
+    "price": 23700.0,
+    "lead_time_days": 45
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 800,
+    "lead_time_days": 6
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 1200,
+  "technician_travel_minutes": 125,
+  "prior_repairs_12m": 2,
+  "customer_sentiment": "neutral",
+  "symptom_text": "control board error code"
+ },
+ {
+  "case_id": "T-077",
+  "product_category": "air_conditioner",
+  "product_age_months": 36,
+  "purchase_price": 50520,
+  "replacement_price": 49000,
+  "warranty_status": "in_warranty",
+  "fault_category": "not_heating",
+  "parts": [
+   {
+    "sku": "AI-NOT-530",
+    "description": "Replacement part",
+    "price": 386.67,
+    "lead_time_days": 18
+   }
+  ],
+  "labour_hours": 1.7,
+  "labour_rate_per_hour": 1000,
+  "technician_travel_minutes": 110,
+  "prior_repairs_12m": 1,
+  "customer_sentiment": "neutral",
+  "symptom_text": "element seems dead, no heat"
+ },
+ {
+  "case_id": "T-078",
+  "product_category": "water_heater",
+  "product_age_months": 110,
+  "purchase_price": 72799,
+  "replacement_price": 65000,
+  "warranty_status": "unknown",
+  "fault_category": "no_power",
+  "parts": [
+   {
+    "sku": "WA-NO_-325",
+    "description": "Replacement part",
+    "price": null,
+    "lead_time_days": 18
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 800,
+    "lead_time_days": 8
+   }
+  ],
+  "labour_hours": 3.5,
+  "labour_rate_per_hour": 1000,
+  "technician_travel_minutes": 150,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "negative",
+  "symptom_text": "does not switch on at all"
+ },
+ {
+  "case_id": "T-079",
+  "product_category": "dishwasher",
+  "product_age_months": null,
+  "purchase_price": 49997,
+  "replacement_price": 49000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "installation_or_setup",
+  "parts": [
+   {
+    "sku": "DI-INS-572",
+    "description": "Replacement part",
+    "price": 29796.67,
+    "lead_time_days": 18
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 800,
+    "lead_time_days": 6
+   }
+  ],
+  "labour_hours": 2.6,
+  "labour_rate_per_hour": 700,
+  "technician_travel_minutes": 20,
+  "prior_repairs_12m": 2,
+  "customer_sentiment": "positive",
+  "symptom_text": "not level after install"
+ },
+ {
+  "case_id": "T-080",
+  "product_category": "dishwasher",
+  "product_age_months": 98,
+  "purchase_price": 54742,
+  "replacement_price": 49000,
+  "warranty_status": "extended",
+  "fault_category": "noise_or_vibration",
+  "parts": [
+   {
+    "sku": "DI-NOI-767",
+    "description": "Replacement part",
+    "price": 6045.0,
+    "lead_time_days": 24
+   }
+  ],
+  "labour_hours": 0.7,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 45,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "negative",
+  "symptom_text": "loud banging noise while running"
+ },
+ {
+  "case_id": "T-081",
+  "product_category": "refrigerator",
+  "product_age_months": 160,
+  "purchase_price": 24567,
+  "replacement_price": 22000,
+  "warranty_status": "in_warranty",
+  "fault_category": "no_power",
+  "parts": [
+   {
+    "sku": "RE-NO_-267",
+    "description": "Replacement part",
+    "price": 165.0,
+    "lead_time_days": 8
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 300,
+    "lead_time_days": 5
+   }
+  ],
+  "labour_hours": 2.9,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 35,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "negative",
+  "symptom_text": "does not switch on at all"
+ },
+ {
+  "case_id": "T-082",
+  "product_category": "oven_or_cooktop",
+  "product_age_months": 184,
+  "purchase_price": 68385,
+  "replacement_price": 65000,
+  "warranty_status": "in_warranty",
+  "fault_category": "door_seal_or_latch",
+  "parts": [
+   {
+    "sku": "OV-DOO-538",
+    "description": "Replacement part",
+    "price": 600.0,
+    "lead_time_days": 10
+   }
+  ],
+  "labour_hours": 3.5,
+  "labour_rate_per_hour": 1200,
+  "technician_travel_minutes": 20,
+  "prior_repairs_12m": 1,
+  "customer_sentiment": "neutral",
+  "symptom_text": "seal torn and loose"
+ },
+ {
+  "case_id": "T-083",
+  "product_category": "dishwasher",
+  "product_age_months": 108,
+  "purchase_price": 17172,
+  "replacement_price": 15000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "no_power",
+  "parts": [
+   {
+    "sku": "DI-NO_-376",
+    "description": "Replacement part",
+    "price": 11416.67,
+    "lead_time_days": 21
+   }
+  ],
+  "labour_hours": 3.0,
+  "labour_rate_per_hour": 1000,
+  "technician_travel_minutes": 35,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "no power since morning"
+ },
+ {
+  "case_id": "T-084",
+  "product_category": "oven_or_cooktop",
+  "product_age_months": 112,
+  "purchase_price": 70556,
+  "replacement_price": 65000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "control_panel_or_display",
+  "parts": [
+   {
+    "sku": "OV-CON-784",
+    "description": "Replacement part",
+    "price": 49750.0,
+    "lead_time_days": 3
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 800,
+    "lead_time_days": 6
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 1000,
+  "technician_travel_minutes": 45,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "positive",
+  "symptom_text": "drum does not turn, motor hums"
+ },
+ {
+  "case_id": "T-085",
+  "product_category": "refrigerator",
+  "product_age_months": 67,
+  "purchase_price": 72392,
+  "replacement_price": 65000,
+  "warranty_status": "extended",
+  "fault_category": "noise_or_vibration",
+  "parts": [
+   {
+    "sku": "RE-NOI-807",
+    "description": "Replacement part",
+    "price": 62116.67,
+    "lead_time_days": 7
+   }
+  ],
+  "labour_hours": 0.8,
+  "labour_rate_per_hour": 1000,
+  "technician_travel_minutes": 125,
+  "prior_repairs_12m": 1,
+  "customer_sentiment": "negative",
+  "symptom_text": "vibrates and walks across the floor"
+ },
+ {
+  "case_id": "T-086",
+  "product_category": "microwave",
+  "product_age_months": 12,
+  "purchase_price": 51431,
+  "replacement_price": null,
+  "warranty_status": "extended",
+  "fault_category": "no_power",
+  "parts": [
+   {
+    "sku": "MI-NO_-819",
+    "description": "Replacement part",
+    "price": 45190.0,
+    "lead_time_days": 21
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 800,
+    "lead_time_days": 4
+   }
+  ],
+  "labour_hours": 2.4,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 110,
+  "prior_repairs_12m": 1,
+  "customer_sentiment": "neutral",
+  "symptom_text": "does not switch on at all"
+ },
+ {
+  "case_id": "T-087",
+  "product_category": "refrigerator",
+  "product_age_months": 31,
+  "purchase_price": 91766,
+  "replacement_price": 80000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "noise_or_vibration",
+  "parts": [
+   {
+    "sku": "RE-NOI-952",
+    "description": "Replacement part",
+    "price": 27720.0,
+    "lead_time_days": 30
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 800,
+    "lead_time_days": 3
+   }
+  ],
+  "labour_hours": 3.9,
+  "labour_rate_per_hour": 1200,
+  "technician_travel_minutes": 180,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "negative",
+  "symptom_text": "loud banging noise while running"
+ },
+ {
+  "case_id": "T-088",
+  "product_category": "water_heater",
+  "product_age_months": 17,
+  "purchase_price": 16056,
+  "replacement_price": 15000,
+  "warranty_status": "extended",
+  "fault_category": "electrical_or_control_board",
+  "parts": [
+   {
+    "sku": "WA-ELE-551",
+    "description": "Replacement part",
+    "price": 4020.0,
+    "lead_time_days": 21
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 300,
+    "lead_time_days": 5
+   }
+  ],
+  "labour_hours": 0.9,
+  "labour_rate_per_hour": 700,
+  "technician_travel_minutes": 180,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "cycles restart by themselves"
+ },
+ {
+  "case_id": "T-089",
+  "product_category": "oven_or_cooktop",
+  "product_age_months": 17,
+  "purchase_price": 16256,
+  "replacement_price": 15000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "not_heating",
+  "parts": [
+   {
+    "sku": "OV-NOT-526",
+    "description": "Replacement part",
+    "price": -935.0,
+    "lead_time_days": 30
+   }
+  ],
+  "labour_hours": 3.8,
+  "labour_rate_per_hour": 700,
+  "technician_travel_minutes": 45,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "water never gets hot"
+ },
+ {
+  "case_id": "T-090",
+  "product_category": "microwave",
+  "product_age_months": 49,
+  "purchase_price": 53598,
+  "replacement_price": 49000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "electrical_or_control_board",
+  "parts": [
+   {
+    "sku": "MI-ELE-370",
+    "description": "Replacement part",
+    "price": 13510.0,
+    "lead_time_days": 30
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 300,
+    "lead_time_days": 3
+   }
+  ],
+  "labour_hours": 2.7,
+  "labour_rate_per_hour": 1200,
+  "technician_travel_minutes": 20,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "control board error code"
+ },
+ {
+  "case_id": "T-091",
+  "product_category": "refrigerator",
+  "product_age_months": 105,
+  "purchase_price": 74008,
+  "replacement_price": 65000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "no_power",
+  "parts": [
+   {
+    "sku": "RE-NO_-906",
+    "description": "Replacement part",
+    "price": 19416.67,
+    "lead_time_days": 10
+   }
+  ],
+  "labour_hours": 3.0,
+  "labour_rate_per_hour": 1000,
+  "technician_travel_minutes": 20,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "negative",
+  "symptom_text": "no power since morning"
+ },
+ {
+  "case_id": "T-092",
+  "product_category": "refrigerator",
+  "product_age_months": 30,
+  "purchase_price": 85270,
+  "replacement_price": 80000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "door_seal_or_latch",
+  "parts": [
+   {
+    "sku": "RE-DOO-579",
+    "description": "Replacement part",
+    "price": 32310.0,
+    "lead_time_days": 2
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 800,
+    "lead_time_days": 5
+   }
+  ],
+  "labour_hours": 1.1,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 180,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "negative",
+  "symptom_text": "seal torn and loose"
+ },
+ {
+  "case_id": "T-093",
+  "product_category": "oven_or_cooktop",
+  "product_age_months": 21,
+  "purchase_price": 56347,
+  "replacement_price": 49000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "control_panel_or_display",
+  "parts": [
+   {
+    "sku": "OV-CON-788",
+    "description": "Replacement part",
+    "price": -4360.0,
+    "lead_time_days": 7
+   }
+  ],
+  "labour_hours": 3.9,
+  "labour_rate_per_hour": 1200,
+  "technician_travel_minutes": 180,
+  "prior_repairs_12m": 1,
+  "customer_sentiment": "neutral",
+  "symptom_text": "panel shows garbled characters"
+ },
+ {
+  "case_id": "T-094",
+  "product_category": "refrigerator",
+  "product_age_months": 133,
+  "purchase_price": 37800,
+  "replacement_price": 36000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "control_panel_or_display",
+  "parts": [
+   {
+    "sku": "RE-CON-786",
+    "description": "Replacement part",
+    "price": 18000.0,
+    "lead_time_days": 21
+   }
+  ],
+  "labour_hours": 3.9,
+  "labour_rate_per_hour": 1000,
+  "technician_travel_minutes": 90,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "display blank, buttons unresponsive"
+ },
+ {
+  "case_id": "T-095",
+  "product_category": "water_heater",
+  "product_age_months": 37,
+  "purchase_price": 55063,
+  "replacement_price": 49000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "control_panel_or_display",
+  "parts": [
+   {
+    "sku": "WA-CON-101",
+    "description": "Replacement part",
+    "price": 46736.67,
+    "lead_time_days": 14
+   }
+  ],
+  "labour_hours": 1.4,
+  "labour_rate_per_hour": 700,
+  "technician_travel_minutes": 110,
+  "prior_repairs_12m": 2,
+  "customer_sentiment": "neutral",
+  "symptom_text": "touch panel not responding"
+ },
+ {
+  "case_id": "T-096",
+  "product_category": "washing_machine",
+  "product_age_months": 133,
+  "purchase_price": 49892,
+  "replacement_price": 49000,
+  "warranty_status": "extended",
+  "fault_category": "water_leak",
+  "parts": [
+   {
+    "sku": "WA-WAT-745",
+    "description": "Replacement part",
+    "price": 36425.0,
+    "lead_time_days": 24
+   }
+  ],
+  "labour_hours": 1.0,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 125,
+  "prior_repairs_12m": 1,
+  "customer_sentiment": "positive",
+  "symptom_text": "dripping from the door"
+ },
+ {
+  "case_id": "T-097",
+  "product_category": "dishwasher",
+  "product_age_months": 4,
+  "purchase_price": 16145,
+  "replacement_price": 15000,
+  "warranty_status": "out_of_warranty",
+  "fault_category": "electrical_or_control_board",
+  "parts": [
+   {
+    "sku": "DI-ELE-379",
+    "description": "Replacement part",
+    "price": 2843.33,
+    "lead_time_days": 3
+   }
+  ],
+  "labour_hours": 2.8,
+  "labour_rate_per_hour": 800,
+  "technician_travel_minutes": 125,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "positive",
+  "symptom_text": "cycles restart by themselves"
+ },
+ {
+  "case_id": "T-098",
+  "product_category": "refrigerator",
+  "product_age_months": 142,
+  "purchase_price": 22882,
+  "replacement_price": 22000,
+  "warranty_status": "in_warranty",
+  "fault_category": "control_panel_or_display",
+  "parts": [
+   {
+    "sku": "RE-CON-102",
+    "description": "Replacement part",
+    "price": 19000.0,
+    "lead_time_days": 3
+   }
+  ],
+  "labour_hours": 1.5,
+  "labour_rate_per_hour": 1000,
+  "technician_travel_minutes": 90,
+  "prior_repairs_12m": 3,
+  "customer_sentiment": "neutral",
+  "symptom_text": "panel shows garbled characters"
+ },
+ {
+  "case_id": "T-099",
+  "product_category": "air_conditioner",
+  "product_age_months": 126,
+  "purchase_price": 53203,
+  "replacement_price": 49000,
+  "warranty_status": "unknown",
+  "fault_category": "installation_or_setup",
+  "parts": [
+   {
+    "sku": "AI-INS-339",
+    "description": "Replacement part",
+    "price": 14855.0,
+    "lead_time_days": 24
+   },
+   {
+    "sku": "EXTRA-1",
+    "description": "Minor part",
+    "price": 1500,
+    "lead_time_days": 8
+   }
+  ],
+  "labour_hours": 1.8,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 45,
+  "prior_repairs_12m": 0,
+  "customer_sentiment": "neutral",
+  "symptom_text": "installed yesterday, will not start properly"
+ },
+ {
+  "case_id": "T-100",
+  "product_category": "microwave",
+  "product_age_months": 50,
+  "purchase_price": 81197,
+  "replacement_price": 80000,
+  "warranty_status": "unknown",
+  "fault_category": "door_seal_or_latch",
+  "parts": [
+   {
+    "sku": "MI-DOO-567",
+    "description": "Replacement part",
+    "price": 60190.0,
+    "lead_time_days": 24
+   }
+  ],
+  "labour_hours": 3.9,
+  "labour_rate_per_hour": 900,
+  "technician_travel_minutes": 20,
+  "prior_repairs_12m": 3,
+  "customer_sentiment": "neutral",
+  "symptom_text": "door will not close properly"
+ }
+]
