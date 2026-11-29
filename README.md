@@ -1,4 +1,4 @@
-# Bruviti Repair vs Replace Classification Service
+#  Repair vs Replace Classification Service
 
 Deterministic policy decision engine for appliance service ticket classification (`repair`, `replace`, `escalate`), implementing business rules D0 through D6 from the Bruviti Campus Drive 2026 specification.
 
